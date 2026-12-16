@@ -7,7 +7,8 @@ print(f"KES {total_cost}")
 
 
 # 6. Four friends share a KES 2,350 bill.Print each person's share using /, then //. Use % to find the shillings left over.
-bill = 2500
+bill = "KES 2,350"
+bill = float(bill.replace("KES ", "").replace(",", ""))
 person_count = 4
 
 # Share using / (Division)
@@ -114,7 +115,7 @@ phone_strip = phone.replace(" ", "")
 print(phone_strip.isdigit())
 
 # Change it to the format +254712345678
-formatted = phone_strip.replace("0", "+254")
+formatted = phone_strip.replace("0", "+254", 1)
 print(formatted)
 
 # 15. Join ["data", "engineering", "cohort", "9"] 

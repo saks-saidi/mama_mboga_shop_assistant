@@ -22,3 +22,10 @@ print(f"Karibu, {customer_name} to Organics stores.")
 # 4. Ask which item they want and how many. Work out the total and print
 item_wanted = input("Which item do you want: ")
 item_quantity = int(input("How many do you want: "))
+
+total_price = item_quantity * item_price01 if item_wanted == item_name01 else \
+              item_quantity * item_price02 if item_wanted == item_name02 else \
+              item_quantity * item_price03 if item_wanted == item_name03 else \
+              item_quantity * item_price04 if item_wanted == item_name04 else \
+              item_quantity * item_price05 if item_wanted == item_name05 else 0
+print(f"The total price for {item_quantity} {item_wanted} is KES {total_price}")
